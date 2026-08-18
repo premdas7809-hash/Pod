@@ -38,7 +38,7 @@ fun ClickWheel(
 
     Box(
         modifier = Modifier
-            .size(300.dp)
+            .size(299.dp)
             .shadow(10.dp, CircleShape)
             .clip(CircleShape)
             .background(Color(0xFFE0E0E0))
